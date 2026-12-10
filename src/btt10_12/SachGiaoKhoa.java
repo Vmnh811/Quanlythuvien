@@ -1,7 +1,6 @@
 package btt10_12;
 
 import java.util.Scanner;
-
 public class SachGiaoKhoa extends Sach {
     private String tinhtrang;
 

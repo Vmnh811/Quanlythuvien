@@ -11,6 +11,10 @@ public abstract class Sach implements IThanhtien {
     public Sach() {
     }
 
+    public String getMaSach() {
+        return masach;
+    }
+
     public Sach(String masach, double dongia, int soluong, String nhaxuatban) {
         this.masach = masach;
         this.dongia = dongia;
